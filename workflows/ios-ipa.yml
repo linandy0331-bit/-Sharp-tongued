@@ -21,6 +21,7 @@ on:
         default: ad-hoc
         options: [ad-hoc, app-store, development]
   push:
+    branches: ["**"]
     tags: ["v*"]
 
 concurrency:
